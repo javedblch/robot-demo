@@ -1,0 +1,53 @@
+{
+  "name": "platformz",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format": "prettier --write \"src/**/*.{js,ts,jsx,tsx,scss,sass,css}\""
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@hookform/resolvers": "^5.1.1",
+    "@react-spring/three": "^10.0.1",
+    "@react-three/drei": "^10.0.7",
+    "@react-three/fiber": "^9.2.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "@react-three/rapier": "^2.1.0",
+    "@uidotdev/usehooks": "^2.4.1",
+    "cheerio": "^1.0.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.19.2",
+    "glslify": "^7.1.1",
+    "gsap": "^3.12.7",
+    "html-react-parser": "^5.2.5",
+    "leva": "^0.10.0",
+    "next": "15.3.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.59.0",
+    "sass": "^1.87.0",
+    "simplex-noise": "^4.0.3",
+    "swiper": "^11.2.6",
+    "three": "^0.176.0",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@fullhuman/postcss-purgecss": "^7.0.2",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.21",
+    "css-mqpacker": "^7.0.0",
+    "cssnano": "^7.0.7",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.1",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5"
+  }
+}

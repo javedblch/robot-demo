@@ -1,0 +1,298 @@
+.section {
+  padding: get-d(195px) get-d(100px) get-d(100px) get-d(100px);
+  font-family: $f-poppins;
+  position: relative;
+  @include respond(lg) {
+    padding: get-lg(165px) get-lg(64px) get-lg(64px) get-lg(64px);
+  }
+  @include respond(md) {
+    padding: 64px 16px;
+  }
+  & form {
+    width: 65%;
+    @include respond(lg) {
+      width: 75%;
+    }
+    @include respond(md) {
+      width: 100%;
+    }
+  }
+  &.finalSection {
+    height: 100vh;
+  }
+}
+
+.title {
+  font-weight: 800;
+  font-size: get-d(165px);
+  line-height: 100%;
+  text-align: center;
+  color: #f0f0f0;
+  margin-bottom: get-d(60px);
+  @include respond(lg) {
+    font-size: get-lg(100px);
+    margin-bottom: get-lg(60px);
+  }
+  @include respond(md) {
+    font-size: 60px;
+    margin-bottom: 32px;
+  }
+}
+
+.subtitle {
+  font-weight: 800;
+  font-size: get-d(24px);
+  line-height: 180%;
+  text-transform: lowercase;
+  @include respond(lg) {
+    font-size: get-lg(24px);
+  }
+  @include respond(md) {
+    font-size: 18px;
+  }
+}
+
+.radio_checkboxes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 75%;
+  grid-gap: get-d(10px);
+  @include respond(lg) {
+    width: 100%;
+    grid-gap: get-lg(10px);
+  }
+  @include respond(md) {
+    grid-gap: 10px;
+  }
+  @include respond(sm) {
+    grid-template-columns: 100%;
+  }
+}
+
+.radio_checkboxes_item {
+  display: flex;
+  align-items: center;
+  gap: get-d(14px);
+  font-weight: 400;
+  font-size: get-d(16px);
+  line-height: 180%;
+  @include respond(lg) {
+    font-size: get-lg(16px);
+    gap: get-lg(14px);
+  }
+  @include respond(md) {
+    font-size: 14px;
+    gap: 10px;
+  }
+  &,
+  & > * {
+    cursor: pointer;
+  }
+  & input {
+    appearance: none;
+    width: get-d(21px);
+    height: get-d(21px);
+    min-width: get-d(21px);
+    min-height: get-d(21px);
+    background: $c-bg;
+    border: get-d(1px) solid $c-primary;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    @include respond(lg) {
+      width: get-lg(21px);
+      height: get-lg(21px);
+      min-width: get-lg(21px);
+      min-height: get-lg(21px);
+    }
+    @include respond(md) {
+      width: 18px;
+      height: 18px;
+      min-width: 18px;
+      min-height: 18px;
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 20%;
+      background: $c-primary;
+      border-radius: 50%;
+      transform: scale(0);
+      transition: transform 0.25s ease-in-out;
+    }
+    &:checked::before {
+      transform: scale(1);
+    }
+  }
+}
+
+.part {
+  display: flex;
+  flex-direction: column;
+  gap: get-d(45px);
+  margin-bottom: get-d(80px);
+  @include respond(lg) {
+    gap: get-lg(45px);
+    margin-bottom: get-lg(80px);
+  }
+  @include respond(md) {
+    gap: 32px;
+    margin-bottom: 32px;
+  }
+}
+
+.errors {
+  font-size: get-d(16px);
+  color: #ff0000;
+  font-weight: 400;
+  opacity: 0;
+  transition: opacity 0.25s ease-in-out;
+  &.visible {
+    opacity: 1;
+  }
+  @include respond(lg) {
+    font-size: get-lg(16px);
+  }
+  @include respond(md) {
+    font-size: 12px;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  & label {
+    font-weight: 400;
+    font-size: get-d(16px);
+    line-height: 180%;
+    text-transform: lowercase;
+    @include respond(lg) {
+      font-size: get-lg(16px);
+    }
+    @include respond(md) {
+      font-size: 14px;
+    }
+  }
+  & input,
+  textarea {
+    padding: get-d(20px) get-d(28px);
+    background: #081c2b;
+    border: get-d(1px) solid #ffffff38;
+    border-radius: get-d(10px);
+    @include respond(lg) {
+      padding: get-lg(14px) get-lg(24px);
+      border: get-lg(1px) solid #ffffff38;
+      border-radius: get-lg(10px);
+    }
+    @include respond(md) {
+      padding: 12px 16px;
+      border: 1px solid #ffffff38;
+      border-radius: 6px;
+    }
+    &::placeholder,
+    & {
+      font-weight: 400;
+      font-size: get-d(16px);
+      line-height: 180%;
+      text-transform: lowercase;
+      color: #ffffff54;
+      @include respond(lg) {
+        font-size: get-lg(16px);
+      }
+      @include respond(md) {
+        font-size: 14px;
+      }
+    }
+    & {
+      color: $c-primary;
+    }
+  }
+  &.full {
+    grid-column: 1 / -1;
+  }
+  @include respond(xs) {
+    grid-column: 1 / -1;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: get-d(20px) get-d(40px);
+  @include respond(lg) {
+    grid-gap: get-lg(20px) get-lg(40px);
+  }
+  @include respond(md) {
+    grid-gap: 16px;
+  }
+}
+
+.blur {
+  height: get-d(410px);
+  margin-top: get-d(100px);
+  @include respond(lg) {
+    height: get-lg(410px);
+    margin-top: get-lg(100px);
+  }
+  @include respond(md) {
+    margin-top: 64px;
+    height: 340px;
+  }
+}
+
+.final {
+  display: flex;
+  flex-direction: column;
+  gap: get-d(24px);
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  opacity: 0;
+  pointer-events: all;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  pointer-events: none;
+  @include respond(lg) {
+    gap: get-lg(24px);
+  }
+  @include respond(md) {
+    gap: 16px;
+  }
+  & .title {
+    margin: 0;
+  }
+  & .subtitle_big {
+    font-weight: 800;
+    font-size: get-d(40px);
+    line-height: 179%;
+    letter-spacing: 0%;
+    text-transform: lowercase;
+    @include respond(lg) {
+      font-size: get-lg(32px);
+    }
+    @include respond(md) {
+      font-size: 24px;
+    }
+  }
+  & .button {
+    padding-inline: get-d(84px);
+    @include respond(lg) {
+      padding-inline: get-lg(84px);
+    }
+    @include respond(md) {
+      padding-inline: 48px;
+    }
+  }
+}
+
+.canvas {
+  z-index: -1;
+}
+
+.isSubmittingBtn {
+  @include respond(md) {
+    width: 100%;
+  }
+}

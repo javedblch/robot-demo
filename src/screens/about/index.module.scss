@@ -1,0 +1,42 @@
+.scene {
+  width: 100vw !important;
+  height: 100vh !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+.About {
+  position: relative;
+  min-height: 100vh;
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+  &.hideProjects {
+    opacity: 0;
+  }
+
+  .description {
+    position: absolute;
+    bottom: get-d(40px);
+    left: get-d(100px);
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    max-width: get-d(612px);
+    text-align: left;
+    &.animated {
+      opacity: 1;
+    }
+    h2 {
+      margin-bottom: 1rem;
+      font-family: $f-poppins;
+      font-size: get-d(40px);
+      font-weight: 800;
+    }
+    p {
+      font-size: get-d(16px);
+      line-height: 1.5;
+      margin-bottom: 1rem;
+      max-width: get-d(504px);
+    }
+  }
+}

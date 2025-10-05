@@ -1,0 +1,25 @@
+.Services {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  .content {
+    max-width: get-d(966px);
+    text-align: center;
+    color: $c-primary;
+    font-family: $f-poppins;
+    font-style: normal;
+    font-weight: 400;
+  }
+  h2 {
+    font-size: get-d(40px);
+    font-weight: 800;
+    line-height: 2;
+    margin-bottom: get-d(20px);
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.48);
+    font-size: get-d(20px);
+  }
+}
