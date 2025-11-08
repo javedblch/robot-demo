@@ -31,8 +31,8 @@ export default function Layout({
   return (
     <html lang="en" suppressHydrationWarning={true}>
       <body className={clsx(fonts.map((font) => font.variable))}>
-        <ScrollRestoration />
-        <RootLayout>{children}</RootLayout>
+
+ {children}
       </body>
     </html>
   );

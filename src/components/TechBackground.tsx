@@ -20,6 +20,7 @@ interface TechBackgroundProps {
 }
 
 export function TechBackground({ containerRef, onRobotLanded, onLoadingComplete }: TechBackgroundProps) {
+
   const rendererRef = useRef<THREE.WebGLRenderer | null>(null);
   const sceneRef = useRef<THREE.Scene | null>(null);
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
@@ -53,6 +54,7 @@ export function TechBackground({ containerRef, onRobotLanded, onLoadingComplete 
   }, [onLoadingComplete, onRobotLanded]);
 
   const createExplosion = useCallback((position: THREE.Vector3) => {
+    
     if (!sceneRef.current) return;
 
     const particleCount = 150;
@@ -84,9 +86,9 @@ export function TechBackground({ containerRef, onRobotLanded, onLoadingComplete 
     
     sceneRef.current.add(particles);
     explosionParticlesRef.current.push(particles);
+
   }, []);
 
-  // Improved mouse move handler with camera-aware rotation
   const handleMouseMove = useCallback((event: MouseEvent) => {
     if (!cameraRef.current || !robotRef.current || !robotLandedRef.current || isMovingRef.current) return;
 

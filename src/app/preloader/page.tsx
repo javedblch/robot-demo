@@ -18,12 +18,12 @@ export default function PreloaderPage() {
   };
 
   const handleLoadingComplete = () => {
-    // Fade out and navigate to main page
+
     if (containerRef.current) {
       containerRef.current.style.transition = 'opacity 1s ease';
       containerRef.current.style.opacity = '0';
       setTimeout(() => {
-        router.push('/'); // Navigate to main page
+        router.push('/');
       }, 1000);
     }
   };
